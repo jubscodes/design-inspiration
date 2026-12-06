@@ -30,7 +30,9 @@ Ask for references in plain words:
 
 ## Requirements
 
-- **Node 18+**. The board builder (`bin/build-moodboard.js`) uses Node builtins only.
+- **Python 3** for the board builder the skill calls (`bin/build_moodboard.py`,
+  stdlib only). `bin/build-moodboard.js` is a Node 18+ equivalent without the
+  `recommendations` block.
 - **ffmpeg** (recommended) for contact sheets, filmstrips and shrinking media. On
   macOS, `sips` is used if ffmpeg is missing.
 - **Claude in Chrome** for Pinterest, Behance, Dribbble and the curated galleries.
@@ -49,7 +51,7 @@ skills/design-inspiration/
 │   ├── pinterest.md  behance.md  dribbble.md  awwwards.md
 │   ├── fonts-in-use.md  galleries.md  are-na.md
 │   └── README.md       which source for what + shared browser rules
-└── bin/build-moodboard.js
+└── bin/build_moodboard.py  (+ build-moodboard.js, Node equivalent)
 ```
 
 ## Part of GSP

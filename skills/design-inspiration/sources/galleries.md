@@ -13,11 +13,14 @@ you must never get past those yourself.
 ## How to use
 
 Navigate, take a screenshot to judge the grid, then extract the card links and
-images with `javascript_exec` (see [README.md](README.md) for the output limits).
+images with `javascript_tool` (see [README.md](README.md) for the output limits).
 For Mobbin, ask the user to sign in themselves in your tab.
 
-For products with both a web and an app surface, pair Mobbin (app flows) with
-Godly or Awwwards (web).
+For products with both a web and an app surface (Rivool especially), pair
+Mobbin (app flows) with Godly or Awwwards (web).
+
+**Mobbin local library:** check `~/Documents/Resources/design/mobbin/` first (one
+folder per exported flow, e.g. `Revolut iOS Onboarding`). Save new exports there.
 
 ## Credits
 

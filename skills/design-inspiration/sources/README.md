@@ -24,14 +24,16 @@ and Fonts In Use work without a browser.
 
 - Open your **own** tab. Never reuse the user's tabs, and close yours at the end.
 - Reject non-essential cookies.
-- `javascript_exec` output that contains URLs with query strings may be blocked.
+- `javascript_tool` output that contains URLs with query strings may be blocked.
   Strip `?…` before returning URLs.
 - Output is cut off at about 1,000 characters. Keep results in a `window`
   variable, or in `sessionStorage` to survive navigation, and read them in chunks
   of 6–15 short rows (IDs and hashes, not full URLs).
-- `javascript_exec` times out after about 45 s. Start long loops in an `async`
+- `javascript_tool` times out after about 45 s. Start long loops in an `async`
   IIFE without awaiting them, then check progress.
 - Never get past a CAPTCHA, a Cloudflare check or a login wall yourself. Ask the user.
+- In zsh, never name a shell loop variable `path`: it's tied to `$PATH` and breaks
+  every command after it.
 - Stay read-only on the user's accounts: no saving, liking, following or
   commenting unless the user asks for that exact action.
 

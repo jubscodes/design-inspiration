@@ -1,6 +1,6 @@
 # Moodboard manifest
 
-`bin/build-moodboard.js` reads this JSON. Only `title` and each item's `image`
+`bin/build_moodboard.py` (and `bin/build-moodboard.js`) read this JSON. Only `title` and each item's `image`
 or `video` are required.
 
 ```json
@@ -32,10 +32,13 @@ or `video` are required.
 }
 ```
 
-- `image`: `https://` URL or path relative to the manifest. With `video`, it's the poster.
+- `image`: `https://` URL or local path, relative to the manifest or absolute. With `video`, it's the poster.
 - `video`: mp4/webm URL or path. Plays muted, looping, inline.
-- `url`: where you found it. `original`: the creator's own post or site, when known.
-- `palette`, `assumptions`, `author`, `tags`: optional, shown when present.
+- `url`: where you found it. `original` (alias `live`): the creator's own post or live site, when known.
+- `palette`: optional swatches shown in the header. Pull them from the references you kept.
+- `assumptions`: optional. Use it when you inferred the brief.
+- `recommendations`: optional `{"title": "...", "items": ["..."]}`, rendered as a numbered block at the top of the board. Pass a list of such objects for several blocks. Python builder only.
+- `author`, `tags` and every other field: optional, shown when present.
 
 ## Shrinking media
 

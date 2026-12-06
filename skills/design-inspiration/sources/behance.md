@@ -18,7 +18,7 @@ blocked (403).
 ## Extracting
 
 Screenshot the grid to judge it, then collect the project card links and cover
-images with `javascript_exec`. Project pages hold the studio name, the full case
+images with `javascript_tool`. Project pages hold the studio name, the full case
 study and often embedded video. Open the strongest projects to get better
 frames and the credit.
 

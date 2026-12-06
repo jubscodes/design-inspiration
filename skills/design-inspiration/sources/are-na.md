@@ -8,7 +8,7 @@ theme, often with less mainstream references.
 
 - **With a token:** if the user provides a personal access token from
   `are.na/developers`, send it as `Authorization: Bearer <token>`. Read it from
-  an environment variable, and never write it into files or the manifest.
+  an environment variable (e.g. `ARENA_TOKEN`), and never write it into files or the manifest.
 - **Without a token:** browse `are.na/search/<query>` in the browser.
 
 ## Credits

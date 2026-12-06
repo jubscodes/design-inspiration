@@ -4,7 +4,8 @@
 towards polished, client-pitch work, which reads as generic for brand or art
 direction.
 
-**Access:** the browser. Search is public, no login needed.
+**Access:** the browser. Search is public, no login needed, which makes it the
+fallback when Chrome isn't signed in to Pinterest.
 
 ## Searching
 
