@@ -1,3 +1,5 @@
+> **Moved.** This tool now lives in [jubscodes/harness](https://github.com/jubscodes/harness/tree/main/skills/design-inspiration), with the rest of my agent tooling. This repo is archived.
+
 # design-inspiration
 
 An agent skill that finds visual references and turns them into a curated
