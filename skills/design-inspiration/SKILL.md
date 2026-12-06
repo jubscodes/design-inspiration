@@ -1,6 +1,6 @@
 ---
 name: design-inspiration
-description: Research visual references and build a design moodboard from Awwwards, Pinterest (via Claude in Chrome), Behance, Dribbble, Fonts In Use and other design galleries, delivered as a self-contained local HTML moodboard (still images or looping video). Use this whenever Julia asks for references, inspiration, a moodboard, "refs", "referências", visual direction, "what are others doing" for a screen, brand, landing page, app flow, typography, color or motion (e.g. animated logos), even if she doesn't say "moodboard" or name a source. Also use it when she shares a Pinterest or Awwwards link and wants more like it.
+description: Research visual references and build a design moodboard from Awwwards, Pinterest (via Claude in Chrome), Behance, Dribbble, Fonts In Use and other design galleries, delivered as a self-contained local HTML moodboard (still images or looping video). Use this whenever the user asks for references, inspiration, a moodboard, "refs", "referências", visual direction, "what are others doing" for a screen, brand, landing page, app flow, typography, color or motion (e.g. animated logos), even if they don't say "moodboard" or name a source. Also use it when they share a Pinterest or Awwwards link and wants more like it.
 ---
 
 # Design inspiration research
@@ -14,7 +14,7 @@ take from it, beat sixty thumbnails.
 Before searching, know:
 
 - **What it's for**: project, surface (landing page, app screen, brand, deck,
-  motion), and for Rivool work both web and app behavior.
+  motion), and for products with both a web and an app surface, both behaviors.
 - **Mood words**: 3–5 adjectives ("warm, editorial, trustworthy, a bit playful").
 - **Hard constraints**: existing brand colors or type, things to avoid.
 - **Still or motion.**
@@ -39,7 +39,7 @@ shared browser-extraction rules), then only the playbooks you'll use
 | Source | Best for | Access |
 |---|---|---|
 | Awwwards | Full websites, layout, motion, award-level craft | Fetch / curl, no login |
-| Pinterest | Mood, color, texture, photography, motion, broad visual direction | Claude in Chrome (Julia's logged-in session) |
+| Pinterest | Mood, color, texture, photography, motion, broad visual direction | Claude in Chrome (the user's logged-in session) |
 | Behance | Brand identities, motion branding case studies | Chrome, public |
 | Dribbble | UI shots, polished logo reveals (leans commercial) | Chrome, public |
 | Fonts In Use | Real-world typography pairings | Fetch / curl |
@@ -86,8 +86,7 @@ The script downloads each image, downscales it with `sips`, embeds it as a
 `data:` URI and writes one self-contained HTML file that works offline, so it
 can be emailed or forwarded. Under the sandbox, pass the image hosts in
 `allowed_domains` (for example `assets.awwwards.com`, `i.pinimg.com`,
-`cdn.dribbble.com`). Local image paths work too. (`bin/build-moodboard.js` is the
-Node equivalent for machines without Python; it doesn't render `recommendations`.)
+`cdn.dribbble.com`). Local image paths work too.
 
 For motion briefs (animated logos, transitions, micro-interactions), add a
 `video` field (an mp4 path or URL) to each item. It embeds as a silent looping
@@ -100,10 +99,10 @@ with `python3 -m http.server <free port> --bind 127.0.0.1`, take a screenshot,
 then stop the server.
 
 Save the board next to the work it supports, for example the project's
-`.design/` or `research/` folder. With no obvious home, use
-`~/Documents/Resources/moodboards/<slug>/`. Keep the manifest beside the HTML so
+`.design/` or `research/` folder. With no obvious home, use the moodboards folder the
+user's CLAUDE.md or filing rules name, else `~/Documents/Resources/moodboards/<slug>/`. Keep the manifest beside the HTML so
 the board can be rebuilt or extended. Never publish it as a hosted Artifact. Give
-Julia the path, the groups, how many picks, and anything you couldn't reach. If
+the user the path, the groups, how many picks, and anything you couldn't reach. If
 other agents will use the board, point them at the manifest, never the HTML.
 
 ## Ground rules

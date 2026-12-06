@@ -16,10 +16,11 @@ Navigate, take a screenshot to judge the grid, then extract the card links and
 images with `javascript_tool` (see [README.md](README.md) for the output limits).
 For Mobbin, ask the user to sign in themselves in your tab.
 
-For products with both a web and an app surface (Rivool especially), pair
+For products with both a web and an app surface (fintech apps especially), pair
 Mobbin (app flows) with Godly or Awwwards (web).
 
-**Mobbin local library:** check `~/Documents/Resources/design/mobbin/` first (one
+**Mobbin local library:** if the user keeps exported Mobbin flows locally (default
+`~/Documents/Resources/design/mobbin/`), check it first (one
 folder per exported flow, e.g. `Revolut iOS Onboarding`). Save new exports there.
 
 ## Credits

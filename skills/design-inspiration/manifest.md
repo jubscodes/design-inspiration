@@ -1,6 +1,6 @@
 # Moodboard manifest
 
-`bin/build_moodboard.py` (and `bin/build-moodboard.js`) read this JSON. Only `title` and each item's `image`
+`bin/build_moodboard.py` reads this JSON. Only `title` and each item's `image`
 or `video` are required.
 
 ```json
